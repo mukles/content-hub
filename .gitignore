@@ -1,0 +1,48 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Logs
+logs
+*.log
+
+# OS
+.DS_Store
+
+# Env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build
+/dist
+/build
+
+# TypeScript
+*.tsbuildinfo
+
+# VSCode
+.vscode/
+
+# Coverage
+coverage/
+
+# Others
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Jest
+/coverage
+
+# Optional
+*.swp
+*.bak
+*.tmp
+
+# Mac
+Thumbs.db
